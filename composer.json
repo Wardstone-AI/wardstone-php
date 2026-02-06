@@ -1,0 +1,34 @@
+{
+    "name": "wardstone/client",
+    "description": "PHP SDK for the Wardstone LLM security API. Detect prompt injection, content violations, data leakage, and unknown links.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["wardstone", "llm", "security", "prompt-injection", "content-moderation", "ai-safety"],
+    "homepage": "https://wardstone.ai",
+    "support": {
+        "email": "jack@wardstone.ai",
+        "docs": "https://wardstone.ai/docs"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Wardstone\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Wardstone\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable"
+}
